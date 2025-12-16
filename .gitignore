@@ -1,0 +1,10 @@
+accelerated_features
+accelerated_features/*
+
+__pycache__
+__pycache__/*
+
+checkpoints
+checkpoints/*
+.vscode
+.vscode/*
